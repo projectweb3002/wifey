@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050510"><title>Living ASCII Portrait — Color Edition</title><link rel="stylesheet" href="styles.css"></head>
+<body><canvas id="wallpaper" aria-label="Animated ASCII portrait"></canvas>
+<div class="toolbar" role="toolbar" aria-label="Animation controls">
+  <div class="brand"><span class="dot"></span><span>LIVE ASCII ART</span></div>
+  <button id="playBtn" type="button">Ⅱ Pause</button><button id="replayBtn" type="button">↻ Replay</button>
+  <label>Color <select id="colorMode"><option value="spectrum">Living spectrum</option><option value="neon">Neon</option><option value="aurora">Aurora</option><option value="mono">Black &amp; white</option></select></label>
+  <label class="speed">Speed <input id="speed" type="range" min=".4" max="2" step=".1" value="1"><output id="speedValue">1×</output></label>
+  <button id="fullBtn" type="button" title="Toggle fullscreen">⛶</button>
+</div>
+<div class="hint">Move your pointer or touch the portrait to awaken the particles</div>
+<script src="portrait-data.js"></script><script src="wallpaper.js"></script></body></html>
